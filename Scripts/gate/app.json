@@ -1,0 +1,167 @@
+{
+ "modules": [
+  {
+   "name": "TouchBridge",
+   "kind": "c",
+   "path": "Sources/TouchBridge",
+   "files": [
+    "include/TouchBridge.h",
+    "include/module.modulemap",
+    "systembridge.m",
+    "touchbridge.c"
+   ]
+  },
+  {
+   "name": "PadCore",
+   "kind": "module",
+   "path": "Sources/PadCore",
+   "files": [
+    "ActionCatalog.swift",
+    "Geometry.swift",
+    "Model.swift",
+    "Modifiers.swift",
+    "Recognizer.swift",
+    "Reducer.swift",
+    "Storage.swift",
+    "Templates.swift"
+   ],
+   "imports": [
+    "Foundation"
+   ]
+  },
+  {
+   "name": "MacInput",
+   "kind": "module",
+   "path": "Sources/MacInput",
+   "files": [
+    "CaptureController.swift",
+    "EventTap.swift",
+    "InputEngine.swift",
+    "TapProcessor.swift",
+    "TouchProvider.swift"
+   ],
+   "imports": [
+    "Foundation",
+    "PadCore",
+    "os"
+   ]
+  },
+  {
+   "name": "GlideCore",
+   "kind": "module",
+   "path": "Sources/GlideCore",
+   "files": [
+    "ActionRunner.swift",
+    "Coordinator.swift",
+    "Indicator.swift",
+    "SystemPort.swift",
+    "Ticks.swift",
+    "VideoClock.swift"
+   ],
+   "imports": [
+    "Foundation",
+    "MacInput",
+    "PadCore",
+    "os"
+   ]
+  },
+  {
+   "name": "MacCapture",
+   "kind": "module",
+   "path": "Sources/MacCapture",
+   "files": [
+    "LiveCapture.swift",
+    "Permission.swift"
+   ],
+   "imports": [
+    "AppKit",
+    "ApplicationServices",
+    "CoreGraphics",
+    "IOKit",
+    "MacInput",
+    "PadCore",
+    "TouchBridge"
+   ]
+  },
+  {
+   "name": "MacActions",
+   "kind": "module",
+   "path": "Sources/MacActions",
+   "files": [
+    "Capabilities.swift",
+    "Haptics.swift",
+    "Hardware.swift",
+    "Keyboard.swift",
+    "SystemPort.swift"
+   ],
+   "imports": [
+    "AppKit",
+    "ApplicationServices",
+    "AudioToolbox",
+    "Carbon.HIToolbox",
+    "CoreAudio",
+    "Foundation",
+    "GlideCore",
+    "PadCore",
+    "TouchBridge",
+    "os"
+   ]
+  },
+  {
+   "name": "GlideUI",
+   "kind": "module",
+   "path": "Sources/GlideUI",
+   "files": [
+    "AppController.swift",
+    "AppModel.swift",
+    "Controls.swift",
+    "DesignKit.swift",
+    "HUD.swift",
+    "HelpView.swift",
+    "LayoutsPane.swift",
+    "OtherPanes.swift",
+    "PadView.swift",
+    "Panel.swift",
+    "PracticeSession.swift",
+    "Preferences.swift",
+    "SettingsPanes.swift",
+    "Shell.swift"
+   ],
+   "imports": [
+    "AppKit",
+    "Combine",
+    "GlideCore",
+    "MacActions",
+    "MacCapture",
+    "MacInput",
+    "PadCore",
+    "ServiceManagement",
+    "SwiftUI",
+    "UniformTypeIdentifiers"
+   ]
+  },
+  {
+   "name": "GlideApp",
+   "kind": "main",
+   "path": "Sources/GlideApp",
+   "files": [
+    "main.swift"
+   ],
+   "imports": [
+    "AppKit",
+    "GlideUI"
+   ]
+  }
+ ],
+ "frameworks": [
+  "AppKit",
+  "ApplicationServices",
+  "Carbon",
+  "CoreAudio",
+  "IOKit",
+  "ServiceManagement",
+  "SwiftUI"
+ ],
+ "libraries": "app-libraries.txt",
+ "symbols": "app-symbols.txt"
+}

@@ -1,0 +1,2 @@
+# Public fingerprint of the owner's certificate. The private key stays in their keychain.
+676556961723F36A00701EF2515A308DA462C5E3

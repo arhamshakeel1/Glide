@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 560" font-family="-apple-system,SF Pro Text,Helvetica,Arial,sans-serif">
+<defs>
+<linearGradient id="sky" x2="0" y2="1"><stop stop-color="#5B4583"/><stop offset=".62" stop-color="#C4746F"/><stop offset="1" stop-color="#7A4A78"/></linearGradient>
+<linearGradient id="warm" x2="0" y2="1"><stop stop-color="#FFB547"/><stop offset="1" stop-color="#D9913A"/></linearGradient>
+<linearGradient id="cool" x2="0" y2="1"><stop stop-color="#5CDBF5"/><stop offset="1" stop-color="#46AECB"/></linearGradient>
+<clipPath id="page"><rect width="960" height="560" rx="28"/></clipPath>
+<clipPath id="left"><rect x="180" y="70" width="76" height="420" rx="16"/></clipPath>
+<clipPath id="right"><rect x="704" y="70" width="76" height="420" rx="16"/></clipPath>
+</defs>
+<g clip-path="url(#page)">
+<rect width="960" height="560" fill="url(#sky)"/>
+<path d="M0 400C180 350 340 372 520 398S840 420 960 372V560H0Z" fill="#6B4579"/>
+<path d="M0 470C220 440 420 486 620 474S860 446 960 462V560H0Z" fill="#47305F"/>
+</g>
+<rect x="164" y="54" width="632" height="452" rx="30" fill="#15101F" fill-opacity=".55" stroke="#fff" stroke-opacity=".28" stroke-width="1.5"/>
+<g clip-path="url(#left)"><rect x="180" y="70" width="76" height="420" fill="#000" fill-opacity=".45"/><rect x="180" y="150" width="76" height="340" fill="url(#warm)"/></g>
+<g clip-path="url(#right)"><rect x="704" y="70" width="76" height="420" fill="#000" fill-opacity=".45"/><rect x="704" y="290" width="76" height="200" fill="url(#cool)"/></g>
+<g fill="#000" fill-opacity=".42" stroke="#fff" stroke-opacity=".2">
+<rect x="268" y="70" width="424" height="70" rx="16"/><rect x="268" y="152" width="424" height="256" rx="16"/><rect x="268" y="420" width="424" height="70" rx="16"/>
+</g>
+<g fill="#fff">
+<path d="M366 105l18-11v22zM348 105l18-11v22z"/><path d="M468 93l19 12-19 12zM492 93h5v24h-5zM501 93h5v24h-5z"/><path d="M594 105l-18-11v22zM612 105l-18-11v22z"/>
+</g>
+<rect x="308" y="452" width="344" height="6" rx="3" fill="#fff" fill-opacity=".28"/><rect x="308" y="452" width="190" height="6" rx="3" fill="#fff"/><circle cx="498" cy="455" r="11" fill="#fff"/>
+<path d="M418 306c-22-62 34-104 80-82s46 92-6 98-66-34-50-60" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round" stroke-opacity=".9"/>
+<text x="480" y="376" fill="#fff" font-size="19" font-weight="500" text-anchor="middle">Draw a shape</text>
+<text x="90" y="274" fill="#fff" font-size="19" font-weight="600" text-anchor="middle">Brightness</text><text x="90" y="300" fill="#EADCF2" font-size="15" font-weight="500" text-anchor="middle">left edge</text>
+<text x="870" y="274" fill="#fff" font-size="19" font-weight="600" text-anchor="middle">Volume</text><text x="870" y="300" fill="#EADCF2" font-size="15" font-weight="500" text-anchor="middle">right edge</text>
+<text x="480" y="36" fill="#fff" font-size="17" font-weight="600" text-anchor="middle">Buttons while you hold the key</text>
+<text x="480" y="536" fill="#fff" font-size="17" font-weight="600" text-anchor="middle">Move through a video</text>
+</svg>

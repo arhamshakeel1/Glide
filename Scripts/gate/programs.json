@@ -1,0 +1,72 @@
+{
+ "glide": {
+  "modules": [
+   {
+    "name": "PadCore",
+    "path": "Sources/PadCore",
+    "files": [
+     "ActionCatalog.swift",
+     "Geometry.swift",
+     "Model.swift",
+     "Modifiers.swift",
+     "Recognizer.swift",
+     "Reducer.swift",
+     "Storage.swift",
+     "Templates.swift"
+    ],
+    "imports": [
+     "Foundation"
+    ]
+   },
+   {
+    "name": "MacInput",
+    "path": "Sources/MacInput",
+    "files": [
+     "CaptureController.swift",
+     "EventTap.swift",
+     "InputEngine.swift",
+     "TapProcessor.swift",
+     "TouchProvider.swift"
+    ],
+    "imports": [
+     "Foundation",
+     "PadCore",
+     "os"
+    ]
+   },
+   {
+    "name": "GlideCore",
+    "path": "Sources/GlideCore",
+    "files": [
+     "ActionRunner.swift",
+     "Coordinator.swift",
+     "Indicator.swift",
+     "SystemPort.swift",
+     "Ticks.swift",
+     "VideoClock.swift"
+    ],
+    "imports": [
+     "Foundation",
+     "MacInput",
+     "PadCore",
+     "os"
+    ]
+   }
+  ],
+  "main": {
+   "path": "Offline",
+   "files": [
+    "main.swift"
+   ],
+   "imports": [
+    "Foundation",
+    "GlideCore",
+    "MacInput",
+    "PadCore"
+   ]
+  },
+  "libraries": "offline-libraries.txt",
+  "symbols": "offline-symbols.txt",
+  "minimum": 400
+ }
+}

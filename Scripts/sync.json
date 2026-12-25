@@ -1,0 +1,30 @@
+{
+ "repository": "Glide",
+ "include": [
+  ".editorconfig",
+  ".gitattributes",
+  ".gitignore",
+  "CHANGELOG.md",
+  "CONTRIBUTING.md",
+  "docs/ARCHITECTURE.md",
+  "docs/GITHUB.md",
+  "docs/images/",
+  "docs/LAYOUT_FORMAT.md",
+  "docs/PERMISSIONS.md",
+  "docs/SAFETY.md",
+  "docs/STATUS.md",
+  "docs/TEMPLATES.md",
+  "Makefile",
+  "MenuTest/",
+  "NOTICES.md",
+  "Offline/",
+  "README.md",
+  "Render/",
+  "Resources/",
+  "Scripts/",
+  "Sources/",
+  "Trial/",
+  "Update Glide.command"
+ ],
+ "exclude": []
+}

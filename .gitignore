@@ -1,0 +1,18 @@
+.build/
+.cache/
+dist/
+.DS_Store
+*.xcuserstate
+CandidateReleases/
+Releases/
+Recovery/
+# Old briefs, reports and builds, kept on this Mac only
+Private/
+/Glide/
+/Glide GitHub Copy/
+*.zip
+.env*
+*.p12
+*.key
+*.pem
+__pycache__/

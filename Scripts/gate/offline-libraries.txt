@@ -1,0 +1,13 @@
+# Reviewed by hand 25 December 2026. Foundation, the C and Objective-C runtimes and the Swift overlays it brings in.
+/usr/lib/libSystem.B.dylib
+/usr/lib/libobjc.A.dylib
+/System/Library/Frameworks/Foundation.framework/Versions/C/Foundation
+/usr/lib/swift/libswiftCore.dylib
+/usr/lib/swift/libswiftCoreFoundation.dylib
+/usr/lib/swift/libswiftDarwin.dylib
+/usr/lib/swift/libswiftDispatch.dylib
+/usr/lib/swift/libswiftObjectiveC.dylib
+/usr/lib/swift/libswiftXPC.dylib
+/usr/lib/swift/libswiftos.dylib
+# NSRunLoop lives here. Used only by the candidate check.
+/System/Library/Frameworks/CoreFoundation.framework/Versions/A/CoreFoundation

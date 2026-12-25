@@ -1,0 +1,4 @@
+* text=auto eol=lf
+*.icns binary
+Scripts/gate/*-symbols.txt linguist-generated
+Scripts/gate/*-libraries.txt linguist-generated
